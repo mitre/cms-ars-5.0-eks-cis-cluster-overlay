@@ -4,7 +4,7 @@ maintainer: MITRE Security Automation Framework (SAF) Team
 copyright: The MITRE Corporation, 2022
 copyright_email: saf@cms.hhs.gov
 license: Apache-2.0
-summary: "CMS ARS 5.0 Overlay InSpec Validation Profile for EKS CIS Benchmark v1.0.1"
+summary: "InSpec profile with tests mapped to the CIS Amazon Elastic Kubernetes Service (EKS) Benchmark v1.0.1"
 version: 0.1.1
 inspec_version: ">= 4.0"
 
